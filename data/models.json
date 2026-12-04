@@ -1,16 +1,16 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-02T21:37:10Z",
+  "generated_at": "2026-12-04T01:03:45Z",
   "providers": {
     "openrouter": {
       "status": "fresh",
       "source_url": "https://openrouter.ai/api/v1/models",
-      "last_successful_update": "2026-12-02"
+      "last_successful_update": "2026-12-04"
     },
     "groq": {
       "status": "fresh",
       "source_url": "https://console.groq.com/docs/rate-limits",
-      "last_successful_update": "2026-12-02"
+      "last_successful_update": "2026-12-04"
     },
     "gemini": {
       "status": "stale",
@@ -31,7 +31,7 @@
       "api_key_url": "https://openrouter.ai/settings/keys",
       "docs_url": "https://openrouter.ai/docs/quickstart",
       "source_url": "https://openrouter.ai/api/v1/models",
-      "last_updated": "2026-12-02"
+      "last_updated": "2026-12-04"
     },
     {
       "provider": "openrouter",
@@ -45,7 +45,7 @@
       "api_key_url": "https://openrouter.ai/settings/keys",
       "docs_url": "https://openrouter.ai/docs/quickstart",
       "source_url": "https://openrouter.ai/api/v1/models",
-      "last_updated": "2026-12-02"
+      "last_updated": "2026-12-04"
     },
     {
       "provider": "openrouter",
@@ -59,7 +59,7 @@
       "api_key_url": "https://openrouter.ai/settings/keys",
       "docs_url": "https://openrouter.ai/docs/quickstart",
       "source_url": "https://openrouter.ai/api/v1/models",
-      "last_updated": "2026-12-02"
+      "last_updated": "2026-12-04"
     },
     {
       "provider": "openrouter",
@@ -73,7 +73,7 @@
       "api_key_url": "https://openrouter.ai/settings/keys",
       "docs_url": "https://openrouter.ai/docs/quickstart",
       "source_url": "https://openrouter.ai/api/v1/models",
-      "last_updated": "2026-12-02"
+      "last_updated": "2026-12-04"
     },
     {
       "provider": "openrouter",
@@ -87,7 +87,7 @@
       "api_key_url": "https://openrouter.ai/settings/keys",
       "docs_url": "https://openrouter.ai/docs/quickstart",
       "source_url": "https://openrouter.ai/api/v1/models",
-      "last_updated": "2026-12-02"
+      "last_updated": "2026-12-04"
     },
     {
       "provider": "openrouter",
@@ -101,7 +101,7 @@
       "api_key_url": "https://openrouter.ai/settings/keys",
       "docs_url": "https://openrouter.ai/docs/quickstart",
       "source_url": "https://openrouter.ai/api/v1/models",
-      "last_updated": "2026-12-02"
+      "last_updated": "2026-12-04"
     },
     {
       "provider": "openrouter",
@@ -115,7 +115,7 @@
       "api_key_url": "https://openrouter.ai/settings/keys",
       "docs_url": "https://openrouter.ai/docs/quickstart",
       "source_url": "https://openrouter.ai/api/v1/models",
-      "last_updated": "2026-12-02"
+      "last_updated": "2026-12-04"
     },
     {
       "provider": "openrouter",
@@ -129,21 +129,35 @@
       "api_key_url": "https://openrouter.ai/settings/keys",
       "docs_url": "https://openrouter.ai/docs/quickstart",
       "source_url": "https://openrouter.ai/api/v1/models",
-      "last_updated": "2026-12-02"
+      "last_updated": "2026-12-04"
     },
     {
       "provider": "openrouter",
-      "model_id": "recursive/flint-v1.0:free",
-      "name": "Recursive: Flint (free)",
+      "model_id": "particle-ai/particle-1:free",
+      "name": "Particle AI: Particle-1 (free)",
       "output_types": [
         "text"
       ],
       "free_type": "free_variant",
-      "model_url": "https://openrouter.ai/recursive/flint-v1.0:free",
+      "model_url": "https://openrouter.ai/particle-ai/particle-1:free",
       "api_key_url": "https://openrouter.ai/settings/keys",
       "docs_url": "https://openrouter.ai/docs/quickstart",
       "source_url": "https://openrouter.ai/api/v1/models",
-      "last_updated": "2026-12-02"
+      "last_updated": "2026-12-04"
+    },
+    {
+      "provider": "openrouter",
+      "model_id": "recursive/flint-v1.1:free",
+      "name": "Recursive: Flint 1.1 (free)",
+      "output_types": [
+        "text"
+      ],
+      "free_type": "free_variant",
+      "model_url": "https://openrouter.ai/recursive/flint-v1.1:free",
+      "api_key_url": "https://openrouter.ai/settings/keys",
+      "docs_url": "https://openrouter.ai/docs/quickstart",
+      "source_url": "https://openrouter.ai/api/v1/models",
+      "last_updated": "2026-12-04"
     },
     {
       "provider": "openrouter",
@@ -157,7 +171,21 @@
       "api_key_url": "https://openrouter.ai/settings/keys",
       "docs_url": "https://openrouter.ai/docs/quickstart",
       "source_url": "https://openrouter.ai/api/v1/models",
-      "last_updated": "2026-12-02"
+      "last_updated": "2026-12-04"
+    },
+    {
+      "provider": "openrouter",
+      "model_id": "~recursive/flint-latest:free",
+      "name": "Recursive: Flint Latest (free)",
+      "output_types": [
+        "text"
+      ],
+      "free_type": "free_variant",
+      "model_url": "https://openrouter.ai/~recursive/flint-latest:free",
+      "api_key_url": "https://openrouter.ai/settings/keys",
+      "docs_url": "https://openrouter.ai/docs/quickstart",
+      "source_url": "https://openrouter.ai/api/v1/models",
+      "last_updated": "2026-12-04"
     },
     {
       "provider": "groq",
@@ -171,7 +199,7 @@
       "api_key_url": "https://console.groq.com/keys",
       "docs_url": "https://console.groq.com/docs/quickstart",
       "source_url": "https://console.groq.com/docs/rate-limits",
-      "last_updated": "2026-12-02"
+      "last_updated": "2026-12-04"
     },
     {
       "provider": "groq",
@@ -185,7 +213,7 @@
       "api_key_url": "https://console.groq.com/keys",
       "docs_url": "https://console.groq.com/docs/quickstart",
       "source_url": "https://console.groq.com/docs/rate-limits",
-      "last_updated": "2026-12-02"
+      "last_updated": "2026-12-04"
     },
     {
       "provider": "groq",
@@ -199,7 +227,7 @@
       "api_key_url": "https://console.groq.com/keys",
       "docs_url": "https://console.groq.com/docs/quickstart",
       "source_url": "https://console.groq.com/docs/rate-limits",
-      "last_updated": "2026-12-02"
+      "last_updated": "2026-12-04"
     },
     {
       "provider": "groq",
@@ -213,7 +241,7 @@
       "api_key_url": "https://console.groq.com/keys",
       "docs_url": "https://console.groq.com/docs/quickstart",
       "source_url": "https://console.groq.com/docs/rate-limits",
-      "last_updated": "2026-12-02"
+      "last_updated": "2026-12-04"
     },
     {
       "provider": "groq",
@@ -227,7 +255,7 @@
       "api_key_url": "https://console.groq.com/keys",
       "docs_url": "https://console.groq.com/docs/quickstart",
       "source_url": "https://console.groq.com/docs/rate-limits",
-      "last_updated": "2026-12-02"
+      "last_updated": "2026-12-04"
     },
     {
       "provider": "gemini",
